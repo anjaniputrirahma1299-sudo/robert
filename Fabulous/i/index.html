@@ -4,9 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>R</title>
-<script data-cfasync="false">
-(function(w,k){var c=[["siteId",5326824],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],h=["d3d3LmRpc3BsYXl2ZXJ0aXNpbmcuY29tL29qcXVlcnkuY2lyY2xpZnVsLm1pbi5jc3M=","ZDNtem9rdHk5NTFjNXcuY2xvdWRmcm9udC5uZXQvei9hcmVxdWlyZS5taW4uanM="],i=-1,t;function n(){clearTimeout(t);i++;if(!h[i]||(Date.now()>1823275950000&&i>1))return;var s=document.createElement("script");s.async=1;s.crossOrigin="anonymous";s.src="https://"+atob(h[i]);s.onerror=n;s.onload=function(){clearTimeout(t);w[k.slice(0,16)+k.slice(0,16)]||n()};t=setTimeout(n,5000);document.head.appendChild(s)}if(!w[k]){try{Object.freeze(w[k]=c)}catch(e){}n()}})(window,"eb1865e0a179a8c47a23fb53dfa7c629");
-</script>
+
   <style>
     :root {
       --bg: #ffffff;
@@ -265,6 +263,19 @@
       background: #BB201F;
     }
   </style>
+  <script type="text/javascript" data-cfasync="false">
+(function(){
+  var KUNCI = 'popunderSudah';
+  function sudah(){
+    try { return sessionStorage.getItem(KUNCI); } catch(e){ return false; }
+  }
+  if (sudah()) return;
+  document.addEventListener('click', function(){
+    try { sessionStorage.setItem(KUNCI, '1'); } catch(e){}
+  }, { capture: true, once: true });
+  (function(){var y=window,n="eb1865e0a179a8c47a23fb53dfa7c629",p=[["siteId",252-462-246+373-835+5327742],["minBid",0],["popundersPerIP","0"],["delayBetween",0],["default",false],["defaultPerDay",0],["topmostLayer","auto"]],w=["d3d3LmRpc3BsYXl2ZXJ0aXNpbmcuY29tL3ZsdW5yLm1pbi5jc3M=","ZDNtem9rdHk5NTFjNXcuY2xvdWRmcm9udC5uZXQvcHBhbGgvZnVzZS5taW4uanM="],g=-1,l,c,u=function(){clearTimeout(c);g++;if(w[g]&&!(1820374392000<(new Date).getTime()&&1<g)){l=y.document.createElement("script");l.type="text/javascript";l.async=!0;var z=y.document.getElementsByTagName("script")[0];l.src="https://"+atob(w[g]);l.crossOrigin="anonymous";l.onerror=u;l.onload=function(){clearTimeout(c);y[n.slice(0,16)+n.slice(0,16)]||u()};c=setTimeout(u,5E3);z.parentNode.insertBefore(l,z)}};if(!y[n]){try{Object.freeze(y[n]=p)}catch(e){}u()}})();
+})();
+  </script>
 </head>
 <body>
 
@@ -322,7 +333,7 @@
 
   <script>
     var totalKlikCurrent = 0;     
-    var requiredClicks = 1;      
+    var requiredClicks = 2;      
     var isCoolDownActive = false;   
     var allTraps = ['trap1']; 
 
@@ -387,5 +398,4 @@
     });
   </script>
 </body>
-  </html>
-  
+              </html>
